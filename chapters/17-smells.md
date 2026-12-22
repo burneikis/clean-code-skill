@@ -2,16 +2,8 @@
 
 ## How to use this file
 
-This list is an index, not the argument. It tells you *that* something smells,
-not *why* or *how to fix it*.
-
-Workflow, per review:
-1. Scan the checklist, note the codes that fire.
-2. Group the codes by their chapter (column below).
-3. **Read each of those chapters before writing the review.** A finding you
-   cannot back with the chapter's reasoning is not a finding yet - drop it or
-   go read.
-4. Cite in the review as `G30 (ch.03)` so the source is checkable.
+Scan the list and note the codes that fire. Before reporting one, read the
+chapter it maps to, then cite it as `G30 (ch.03)`.
 
 | Codes | Read before reporting |
 | --- | --- |
